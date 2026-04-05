@@ -1,0 +1,14 @@
+[project]
+name = "raspberry-py-bins"
+version = "0.1.0"
+description = "Raspberry Pi bin collection indicator using NeoPixel LEDs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]

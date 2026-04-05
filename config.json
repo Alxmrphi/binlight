@@ -1,0 +1,17 @@
+{
+  "uprn": "YOUR_UPRN_HERE",
+  "gpio_pin": 18,
+  "num_leds": 7,
+  "brightness": 0.5,
+  "always_on": true,
+  "collection_cutoff_time": "07:00",
+  "light_on_time": "18:00",
+  "light_off_time": "00:00",
+  "api_base_url": "https://api.liverpool.gov.uk",
+  "num_dates": 3,
+  "colour_map": {
+    "1": [128, 0, 128],
+    "2": [0, 0, 255],
+    "3": [0, 255, 0]
+  }
+}
